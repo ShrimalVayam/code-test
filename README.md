@@ -1,104 +1,182 @@
-# 📝 Cadmus Collaborative Editing Environment
+# ✨ Cadmus Software Engineer Homework Task
 
-This is a **full-stack collaborative text editing application** built as part of the Cadmus Software Engineer **Homework Task**.
-
-It features a **React + TypeScript** frontend powered by **TipTap (ProseMirror)** for rich-text editing and collaboration, and a **Node.js + Express + Prisma** backend connected to a **PostgreSQL** database.
-
-The application demonstrates **real-time collaborative editing** using ProseMirror’s official collaboration plugin, providing a multi-user editing experience with conflict resolution, live synchronization, and persistent storage.
+A **real-time collaborative text editor** built using **ProseMirror (TipTap)** with a **React + TypeScript** frontend and a **Node.js + Express + Prisma + PostgreSQL** backend.
+This project showcases **live multi-user document editing, conflict resolution**, and **persistent synchronization** — built for the **Cadmus Software Engineer Homework Task**.
 
 ---
 
-## 🖥️ Tech Stack
+## ⚙️ Overview
 
-**Frontend (client):**
-
-- ⚛️ React + TypeScript
-- 🎨 Tailwind CSS
-- 🧠 TipTap Editor
-- 🤝 ProseMirror Collaboration Stack
-- 💅 Lucide React Icons
-- 🧰 ESLint + Prettier
-- 🧱 Vite Plugin React
-
-**Backend (api):**
-
-- 🟩 Node.js
-- 🚏 Express.js
-- 📘 TypeScript
-- 🗂️ Prisma ORM
-- 🐘 PostgreSQL
-- 🔁 Nodemon
-- 🧱 ts-node
-
-**Dev Tools:**
-
-- 📦 pnpm
-- 🐳 Docker + docker-compose
-- ✨ ESLint + Prettier
-- ⚡ Vite
+- 🧱 **Architecture**: Full-stack monorepo (managed by pnpm)
+- ⚛️ Frontend: React + TipTap + TailwindCSS
+- 🟩 Backend: Node.js + Express + Prisma + PostgreSQL
+- 🐳 Deployment: Docker + Docker Compose
 
 ---
 
-## 🌐 Features
+## 🧠 Key Features
 
-- ⚡ **Real‑time editing**: Instant updates with debounce handling for smooth typing and consistent state.
-- 🧰 **Rich toolbar**: Bold, italic, lists, links, undo/redo, and formatting shortcuts for faster authoring.
-- 🔍 **Multi‑filter view**: Content filters to refine what’s visible while writing and reviewing text.​
-- 🧮 **Live word count**: Dynamic words/characters counter that updates as you type for precise limits.
-- ♻️ **Reset document**: One‑click button to clear the editor and start fresh without manual deletion.
-- ♿ **Accessibility‑friendly**: Keyboard navigation and Markdown syntax support for inclusive editing workflows.
+- ⚡ **Real-time Collaboration**: Smooth live updates and multi-user editing.
+- 🧰 **Rich Editor Toolbar**: Formatting, links, undo/redo, and keyboard shortcuts.
+- 🧮 **Dynamic Word Count**: Live updates for word and character stats.​
+- 🔍 **Filter Views**: Toggle between content filters while writing.
+- ♻️ **Reset Document**: Start fresh instantly with one click.
+- ♿ **Accessible by Design**: Keyboard navigation and markdown-friendly.
 
 ---
 
-## 📁 Project Structure
+## 🧩 Tech Stack
+
+**🎨 Frontend**
 
 ```
-cadmus-prosemirror-task/
-├─ client/
-│  ├─ .github/
-│  ├─ .husky/
-│  ├─ .vscode/
-│  ├─ node_modules/
-│  ├─ public/
-│  ├─ src/
-│  ├─ .gitignore
-│  ├─ .prettierignore
-│  ├─ .prettierrc
-│  ├─ eslint.config.js
-│  ├─ index.html
-│  ├─ package.json
-│  ├─ pnpm-lock.yaml
-│  ├─ tsconfig.app.json
-│  ├─ tsconfig.json
-│  ├─ tsconfig.node.json
-│  ├─ vite.config.ts
-├─ node_modules/
-├─ server/
-│  ├─ logs/
-│  ├─ node_modules/
-│  ├─ prisma/
-│  ├─ src/
-│  ├─ .env
-│  ├─ .gitignore
-│  ├─ .prettierignore
-│  ├─ .prettierrc
-│  ├─ eslint.config.js
-│  ├─ nodemon.json
-│  ├─ package.json
-│  ├─ pnpm-lock.yaml
-│  ├─ tsconfig.json
-├─ .gitignore
-├─ docker-compose.yml
-├─ package.json
-├─ pnpm-lock.yaml
-├─ pnpm-workspace.yaml
-├─ README.md
+| Technology              | Description                    |
+| ----------------------- | ------------------------------ |
+| ⚛️ React + TypeScript   | UI & component logic           |
+| 🎨 Tailwind CSS         | Styling framework              |
+| 🧠 TipTap (ProseMirror) | Rich-text collaborative editor |
+| 💅 Lucide Icons         | Modern icon system             |
+| ⚡ Vite                 | Dev & build tool               |
+| 🧰 ESLint + Prettier    | Linting and formatting         |
+```
+
+**🖥️ Backend**
+
+```
+| Technology           | Description                |
+| -------------------- | -------------------------- |
+| 🟩 Node.js + Express | API & server framework     |
+| 🗂️ Prisma ORM        | Database modeling          |
+| 🐘 PostgreSQL        | Persistent storage         |
+| 🔁 Nodemon           | Hot reload for development |
+| 🧱 ts-node           | TypeScript runtime         |
+
+```
+
+**🧪 Dev Tools**
+
+```
+| Tool                 | Description                  |
+| -------------------  | ---------------------------- |
+| 📦 pnpm              | Monorepo & workspace manager |
+| 🐳 Docker            | Containerization             |
+| ✨ ESLint + Prettier | Code style enforcement       |
+| ⚡ Vite              | Fast frontend builds         |
+
+```
+
+## 🧮 Project Structure
+
+```
+Cadmus Software Engineer Homework Task/
+├── client/           # Frontend app (React + TipTap)
+│   ├── src/
+│   ├── public/
+│   └── vite.config.ts
+│
+├── server/           # Backend app (Express + Prisma)
+│   ├── src/
+│   ├── prisma/
+│   └── .env
+│
+├── docker-compose.yml
+├── pnpm-workspace.yaml
+├── package.json
+└── README.md
+
 
 ```
 
 ---
 
-🧪 Development Environment Used
+## 🌍 Environment Setup
+
+**🧾 Client .env**
+
+```env
+VITE_API_BASE_URL=http://localhost:4000
+VITE_COLLAB_BASE=/collab
+```
+
+**🔐 Server .env**
+
+```env
+PORT=4000
+
+POSTGRES_USER=your_db_user
+POSTGRES_PASSWORD=your_db_password
+POSTGRES_DB=your_db_name
+POSTGRES_HOST=localhost
+POSTGRES_PORT=5438
+
+DATABASE_URL="postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}:${POSTGRES_PORT}/${POSTGRES_DB}?schema=public"
+
+```
+
+---
+
+## 🚀 Getting Started
+
+### 💡 All commands below should be executed from the root of the project.
+
+### 🐳 Option 1: Run with Docker
+
+```bash
+docker compose up
+```
+
+### 📦 Option 2: Install Dependencies
+
+```bash
+pnpm install
+pnpm run build:prisma
+```
+
+### 🧠 Option 3: Run Manually (with pnpm workspaces)
+
+## Start backend:
+
+```bash
+pnpm --filter server dev
+```
+
+## Start frontend:
+
+```bash
+pnpm --filter client dev
+```
+
+App will be live at:  
+👉 **Frontend**: `http://localhost:3000`  
+👉 **Backend**: `http://localhost:4000`
+
+---
+
+## 🧑‍💻 Development Notes
+
+**🧩 Monorepo Architecture**
+
+- Managed by pnpm workspaces for unified dependency control.
+- Client and Server act as isolated packages with shared linting and TypeScript config.
+
+**🧠 Type Safety & Tooling**
+
+- Full end-to-end type safety via TypeScript.
+- ESLint + Prettier maintain consistent style across codebases.
+
+**🔁 Collaboration Logic**
+
+- Built on ProseMirror Collaboration Plugin for real-time conflict resolution.
+- Each client maintains its own version and clientId for synchronized editing.
+
+**🛠️ Future Enhancements**
+
+- 🔒 Add JWT Authentication for real multi-user sessions.
+- 🧪 Add testing suites with Vitest/Jest and Supertest.
+
+---
+
+## 🧪 Development Environment Used
 
 | Tool    | Version      |
 | ------- | ------------ |
@@ -107,106 +185,14 @@ cadmus-prosemirror-task/
 | Docker  | v28.1.1      |
 | OS      | Ubuntu 23.04 |
 
----
+## 🖼️ Snapshots
 
-## ⚙️ Environment Variables
+![📊 Dashboard Preview](/assets/app-dashboard.png)
 
-Create a `.env` file inside both **server/** and **client/**:
+## Working demo
 
-**🎨 client/.env**
+![🎬 Working Demo](/assets/app-dashboard.gif)
 
-```env
-# 🌍 API Endpoint
-VITE_API_BASE_URL=http://localhost:4000
-VITE_COLLAB_BASE=/collab
 ```
-
-**📡 server/.env**
-
-```env
-# 🚀 Server Config
-PORT=4000
-
-# 🐘 PostgreSQL Config
-POSTGRES_USER=your_db_user
-POSTGRES_PASSWORD=your_db_password
-POSTGRES_DB=your_db_name
-POSTGRES_HOST=localhost
-POSTGRES_PORT=5438
-
-# 🔗 Prisma Connection URL
-DATABASE_URL="postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${POSTGRES_HOST}:${POSTGRES_PORT}/${POSTGRES_DB}?schema=public"
+🏁 Built with ❤️ using React, TipTap, Node.js, Prisma, and Docker.
 ```
-
----
-
-## 🚀 Running the App [All commands to be executed on root folder]
-
-### 1 Run with Docker
-
-```bash
-docker compose up
-```
-
-### 2 Install dependencies
-
-This step will install the dependencies on both server and client folders
-
-At the root of the project:
-
-```bash
-pnpm install
-pnpm run build:prisma
-```
-
-### 3 Run manually with pnpm workspaces
-
-We will start the backend and frontend in this step individually
-
-Start backend:
-
-```bash
-pnpm --filter server dev
-```
-
-Start frontend:
-
-```bash
-pnpm --filter client dev
-```
-
-App will be running at:  
-👉 Frontend: `http://localhost:3000`  
-👉 Backend: `http://localhost:4000`
-
----
-
-## 🧑‍💻 Developer Notes
-
-🧩 **Monorepo Setup**
-
-- The project follows a monorepo architecture powered by pnpm workspaces, ensuring a unified dependency graph and simplified builds.
-- Both client and server are managed as isolated packages, yet share consistent linting, formatting, and TypeScript configurations.
-
-🧠 **Type Safety & Tooling**
-
-- End-to-end type safety is achieved with TypeScript on both client and server.
-- ESLint and Prettier ensure consistent code quality and formatting across the repo.
-
-🔁 **Collaboration & Sync Logic**
-
-- The editor leverages ProseMirror’s collaboration plugin to handle concurrent document editing.
-- Each user instance maintains a version and clientId, ensuring updates are synchronized even when multiple users edit simultaneously.
-
-🚀 **Future Improvements**
-
-- Add user authentication (JWT) for multi-user sessions.
-- Add testing suites (Vitest/Jest + Supertest) for backend and frontend coverage.
-
-## App snapshots
-
-![Dashboard preview](/assets/app-dashboard.png)
-
-## Working App demo
-
-![Dashboard demo](/assets/app-dashboard.gif)
